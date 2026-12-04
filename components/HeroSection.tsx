@@ -1,7 +1,7 @@
 // import Link from "next/link";
 // export default function HeroSection() {
 //     return (
-//         <section className="hero-section hero-2 bg-cover" style={{ backgroundImage: "url('/assets/img/home-2/hero/hero-bg.jpg')" }}>
+//         <section className="hero-section hero-2 bg-cover fix" style={{ backgroundImage: "url('/assets/img/home-2/hero/hero-bg.jpg')", overflow: "hidden" }}>
 //             <div className="top-shape">
 //                 <img src="assets/img/home-2/hero/left-shape.png" alt="img" />
 //             </div>
@@ -73,7 +73,7 @@ import Link from "next/link";
 
 export default function HeroSection() {
     return (
-        <section className="hero-section hero-2 bg-cover" style={{ backgroundImage: "url('/assets/img/home-2/hero/hero-bg.jpg')" }}>
+        <section className="hero-section hero-2 bg-cover fix" style={{ backgroundImage: "url('/assets/img/home-2/hero/hero-bg.jpg')", overflow: "hidden" }}>
             <div className="top-shape">
                 <img src="assets/img/home-2/hero/left-shape.png" alt="img" />
             </div>
@@ -109,22 +109,22 @@ export default function HeroSection() {
                     <div className="col-lg-12">
                         <div className="hero-content">
                             <h2 className="sub-title subtitle text-uppercase tx-subTitle">
-                                Best Gaming, Streaming & Editing PC Shop in Chennai
+                                Best Gaming, Streaming &amp; Editing PC Shop in Chennai
                             </h2>
-                            <h2 className="hero_title" style={{ lineHeight: "1" }}>
-                                <span style={{ display: "block", color: "#cbfe1c", fontSize: "4.5rem", marginBottom: "0.1rem" }}>
+                            <h2 className="hero_title" style={{ lineHeight: "1.1" }}>
+                                <span style={{ display: "block", color: "#cbfe1c", marginBottom: "0.15rem" }}>
                                     High Performance
                                 </span>
-                                <span style={{ display: "block", fontSize: "4.5rem", marginBottom: "0.1rem" }}>
+                                <span style={{ display: "block", marginBottom: "0.15rem" }}>
                                     Gaming PCs, Streaming
                                 </span>
-                                <span style={{ display: "block", fontSize: "4.5rem" }}>
-                                    &amp; Setups Editing Pcs
+                                <span style={{ display: "block" }}>
+                                    Setups &amp; Editing Pcs
                                 </span>
                             </h2>
                             <div className="hero-sub-content">
                                 <p className="">
-                                    IT Fixer is a trusted gaming PC builder in Chennai, serving gamers, streamers, video editors, content creators and professionals who need reliable performance. As a dedicated PC Solution in Chennai, we help you choose, assemble and upgrade custom systems to suit your usage, budget and future requirements.
+                                    IT Fixer is a gaming PC builder in Chennai, helping gamers, streamers, video editors and professionals choose systems suited to their requirements. As a PC Solution in Chennai, we provide custom PC building, assembly and upgrade services with suitable components based on usage, budget and future performance needs.
                                 </p>
                                 <Link href="/contact" className="theme-btn style-2 ">
                                     <span className="left-line"></span>

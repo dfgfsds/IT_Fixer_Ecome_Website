@@ -41,22 +41,16 @@ export default function WhyChooseITFixer() {
 
           <div className="d-inline-flex align-items-center gap-2 hero-badge mb-3">
             <span className="badge-pulse-dot"></span>
-            <Sparkles size={15} className="text-brand" />
+
             <span className="badge-text">BALANCED CONFIGURATION</span>
           </div>
 
           <h1 className="seo-h1 fw-bold tracking-tight mb-3">
-            How Gaming PC Builder in Chennai Plans a Balanced Configuration
+            How a Gaming PC Builder in Chennai Plans a Balanced Configuration
           </h1>
 
-          <p className="seo-p subtitle-lead mx-auto mb-3" style={{ maxWidth: "860px" }}>
-            A gaming PC should suit your favourite games, monitor resolution, software needs and budget. As a Gaming PC Builder in Chennai, IT Fixer helps customers choose compatible components for their intended use.
-          </p>
-
-          <div className="lead-divider mx-auto my-3"></div>
-
           <p className="seo-p subtitle-lead mx-auto mb-0" style={{ maxWidth: "860px" }}>
-            We focus on balanced configurations that deliver practical performance without unnecessary spending.
+            Choosing a gaming PC involves considering the games you play, monitor resolution, software requirements and available budget. As an experienced Gaming PC Builder in Chennai, IT Fixer helps you compare compatible components and prioritise hardware that delivers suitable performance without unnecessary upgrades or additional spending.
           </p>
         </div>
 
@@ -77,13 +71,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Sliders size={20} />
                     </div>
-                    <span className="card-tag">CONSULTATION</span>
+
                   </div>
                   <h2 className="seo-h2">
-                    What to Discuss with Custom Gaming PC Builder in Chennai
+                    What to Discuss with a Custom Gaming PC Builder in Chennai
                   </h2>
                   <p className="seo-p mb-0">
-                    Consider your gaming needs, budget and future plans before choosing a PC. A Gaming PC Build in Chennai can help you select a suitable configuration and spend wisely on the components that matter most.
+                    Before choosing your system, discuss your gaming preferences, budget and future upgrade plans. A Gaming PC Build in Chennai should reflect your actual requirements, helping you prioritize essential components and make a cost-effective buying decision.
                   </p>
                 </div>
               </div>
@@ -95,13 +89,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <ShieldCheck size={20} />
                     </div>
-                    <span className="card-tag">STORE GUIDANCE</span>
+
                   </div>
                   <h2 className="seo-h2">
-                    How to Choose Gaming PC Store in Chennai
+                    How to Choose the Right Gaming PC Store in Chennai
                   </h2>
                   <p className="seo-p mb-0">
-                    When choosing a Gaming PC Store in Chennai, look for clear guidance, warranty support and reliable technical assistance. IT Fixer helps you find a gaming desktop, creator PC or laptop that suits your needs.
+                    When selecting a Gaming PC Store in Chennai, consider product quality, warranty coverage, technical expertise and after-sales support. IT Fixer helps you explore suitable gaming desktops, creator PCs and laptops with practical guidance to make an informed purchase.
                   </p>
                 </div>
               </div>
@@ -121,30 +115,30 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Gamepad2 size={20} />
                     </div>
-                    <span className="card-tag">PLAY STYLES</span>
+
                   </div>
                   <h2 className="seo-h2">
                     Custom Gaming PC Builds for Different Play Styles
                   </h2>
                   <p className="seo-p mb-3">
-                    Our configurations can support a range of requirements:
+                    IT Fixer offers gaming PC configurations for different gaming preferences and performance goals, including:
                   </p>
                   <ul className="seo-spec-list mb-0">
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
-                      <span>Competitive esports and high-refresh-rate gaming</span>
+                      <span>Competitive esports with high-refresh-rate gaming.</span>
                     </li>
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
-                      <span>AAA titles with detailed graphics</span>
+                      <span>AAA titles with detailed graphics and immersive gameplay.</span>
                     </li>
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
-                      <span>1080p, 1440p and 4K gaming, depending on the hardware</span>
+                      <span>1080p, 1440p and 4K gaming based on hardware capabilities.</span>
                     </li>
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
-                      <span>VR-compatible setups where the selected components support them.</span>
+                      <span>VR-compatible setups with supported components.</span>
                     </li>
                   </ul>
                 </div>
@@ -157,13 +151,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Layers size={20} />
                     </div>
-                    <span className="card-tag">BUDGET PLANNING</span>
+
                   </div>
                   <h2 className="seo-h2">
-                    Choosing Gaming PC Builder in Chennai for Your Budget
+                    Choosing a Custom Gaming PC Builder in Chennai for Your Budget
                   </h2>
                   <p className="seo-p mb-0">
-                    A Gaming PC Builder in Chennai can help you choose a PC that fits your budget and performance needs. IT Fixer offers gaming desktops, streaming PCs and editing systems for different uses.
+                    When comparing Gaming PC accessories in Chennai, consider how each component supports your intended setup and overall budget. IT Fixer also helps customers explore gaming desktops, streaming PCs and editing systems based on their performance requirements.
                   </p>
                 </div>
               </div>
@@ -183,16 +177,16 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Tv size={20} />
                     </div>
-                    <span className="card-tag">BROADCAST RIGS</span>
+
                   </div>
                   <h3 className="seo-h3">
-                    Streaming PCs for YouTubers &amp; Live Creators From PC Build Near me
+                    Streaming PCs for YouTubers &amp; Live Creators from a PC Builder Near Me
                   </h3>
                   <p className="seo-p mb-3">
-                    Streaming PCs need to handle broadcasting software, audio and video inputs, and gameplay when required. The ideal setup depends on your content and streaming quality.
+                    A streaming PC needs to handle gameplay, broadcasting software and recording tasks efficiently. The ideal configuration depends on your streaming platform, content format and production requirements.
                   </p>
                   <p className="seo-p mb-0">
-                    IT Fixer helps creators choose PCs for YouTube, Twitch, podcasts and online classes. If you&apos;re looking for a PC Builder Near me, we can recommend a suitable setup for your needs and budget without unnecessary extras.
+                    IT Fixer assists YouTubers, Twitch streamers, podcasters and online educators in selecting suitable hardware. If you&apos;re searching for a PC Builder Near Me, our team can help you compare configurations based on your workflow and budget.
                   </p>
                 </div>
               </div>
@@ -204,16 +198,16 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Monitor size={20} />
                     </div>
-                    <span className="card-tag">CREATIVE SUITE</span>
+
                   </div>
                   <h3 className="seo-h3">
                     Editing PCs &amp; Creative Workstations from a Gaming PC Builder in Chennai
                   </h3>
                   <p className="seo-p mb-3">
-                    Video editors, designers and animators need PCs that run their creative software smoothly. IT Fixer builds editing systems for Adobe Premiere Pro, After Effects, Photoshop, DaVinci Resolve and Blender.
+                    IT Fixer builds editing PCs and creative workstations for video editors, graphic designers and 3D artists. Whether you use Adobe Premiere Pro, After Effects, Photoshop, DaVinci Resolve or Blender, we help you choose a system suited to your creative workflow.
                   </p>
                   <p className="seo-p mb-0">
-                    As a computer store Chennai customers can approach for PC solutions, IT Fixer helps you choose a workstation for projects such as reels, wedding films, product videos and corporate content. Our team considers your project needs and budget to recommend a suitable setup.
+                    For customers exploring a Custom PC Build in Chennai, IT Fixer provides hardware guidance and workstation upgrade assistance for wedding film production, product photography, corporate videos and animation projects.
                   </p>
                 </div>
               </div>
@@ -233,34 +227,16 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <HelpCircle size={20} />
                     </div>
-                    <span className="card-tag">BUYER CHECKLIST</span>
+
                   </div>
                   <h3 className="seo-h3">
-                    Questions to Ask at Prebuild PC Store in Chennai
+                    Questions to Ask at a Prebuilt PC in Chennai
                   </h3>
                   <p className="seo-p mb-3">
-                    A good Gaming PC Store in Chennai should answer your questions clearly. Before buying, ask about:
+                    Before purchasing a prebuilt system, compare component specifications, warranty coverage, technical support and future upgrade options at a Gaming PC Store in Chennai.
                   </p>
-                  <ul className="seo-spec-list mb-3">
-                    <li>
-                      <span className="spec-check"><Check size={14} /></span>
-                      <span>Component compatibility and specifications</span>
-                    </li>
-                    <li>
-                      <span className="spec-check"><Check size={14} /></span>
-                      <span>Warranty coverage and technical support</span>
-                    </li>
-                    <li>
-                      <span className="spec-check"><Check size={14} /></span>
-                      <span>Performance for your intended use</span>
-                    </li>
-                    <li>
-                      <span className="spec-check"><Check size={14} /></span>
-                      <span>Options for future upgrades</span>
-                    </li>
-                  </ul>
                   <p className="seo-p mb-0">
-                    At our Gaming PC Shop Chennai, customers can discuss these points before choosing a PC. We help both first-time buyers and experienced gamers make informed decisions.
+                    At IT Fixer, a Gaming PC Shop Chennai customers can approach for configuration guidance, we help first-time buyers and experienced gamers understand the available options before making a purchase.
                   </p>
                 </div>
               </div>
@@ -272,16 +248,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Wrench size={20} />
                     </div>
-                    <span className="card-tag">STORE SERVICES</span>
+
                   </div>
                   <h3 className="seo-h3">
-                    Services Offered by Gaming PC Store in Chennai
+                    Services Offered by a Gaming PC Store Chennai
                   </h3>
-                  <p className="seo-p mb-3">
-                    A Gaming PC Store Chennai can help you find systems for gaming, content creation and everyday tasks. IT Fixer also offers gaming laptops and component upgrades.
-                  </p>
                   <p className="seo-p mb-0">
-                    When choosing a Gaming PC Shop in Chennai for a custom build, discuss your budget and requirements with our team to find a suitable configuration.
+                    A Gaming PC Store Chennai customers can rely on should provide solutions for gaming, content creation, everyday computing and hardware upgrades. At IT Fixer, a trusted Gaming PC Shop in Chennai, our team helps you compare available systems and services based on your intended use.
                   </p>
                 </div>
               </div>
@@ -301,16 +274,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Cpu size={20} />
                     </div>
-                    <span className="card-tag">UPGRADES &amp; SUPPORT</span>
+
                   </div>
                   <h3 className="seo-h3">
-                    Computer Store in Chennai for Upgrades &amp; Technical Support
+                    Gaming PC Shop in Chennai for Upgrades &amp; Technical Support
                   </h3>
-                  <p className="seo-p mb-3">
-                    If your computer runs slowly or struggles with newer software, upgrading existing hardware may be a practical alternative to buying a new system.
-                  </p>
                   <p className="seo-p mb-0">
-                    As a computer store in Chennai, IT Fixer provides SSD and RAM upgrades, graphics card replacements, cooling improvements and hardware troubleshooting.
+                    If your computer struggles with demanding applications, a suitable hardware upgrade may improve its performance and extend its usability. As a computer store in Chennai, IT Fixer provides SSD and RAM upgrades, graphics card replacements, cooling improvements and hardware troubleshooting.
                   </p>
                 </div>
               </div>
@@ -322,13 +292,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <CheckCircle2 size={20} />
                     </div>
-                    <span className="card-tag">COMPATIBILITY CHECK</span>
+
                   </div>
                   <h3 className="seo-h3">
-                    Choosing computer shop in Chennai for Compatible Components
+                    Choosing a Gaming PC in Chennai for Compatible Components
                   </h3>
                   <p className="seo-p mb-0">
-                    A computer store Chennai can help you check dimensions, connections, power requirements and component compatibility before purchasing replacement parts. Our team explains the available options to help you choose the right components for your system.
+                    Before purchasing replacement parts, check their dimensions, connections, power requirements and compatibility with your existing setup. At IT Fixer, customers exploring a Custom pc Build in Chennai can get guidance on selecting compatible components and avoiding installation issues.
                   </p>
                 </div>
               </div>
@@ -348,16 +318,16 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Activity size={20} />
                     </div>
-                    <span className="card-tag">DIAGNOSTICS</span>
+
                   </div>
                   <h4 className="seo-h4">
-                    When to Visiting Computer Shop Chennai
+                    When to Visit a Prebuilt pc store in Chennai
                   </h4>
                   <p className="seo-p mb-3">
-                    Visit a computer shop Chennai if your PC overheats, restarts frequently or struggles to run applications. Diagnosing the problem first can help you avoid replacing parts unnecessarily.
+                    If your PC overheats, restarts unexpectedly or takes too long to run applications, a professional hardware check can help identify the cause before you spend money on replacements.
                   </p>
                   <p className="seo-p mb-0">
-                    At IT Fixer, customers looking for a computer shop in Chennai can discuss their PC&apos;s current condition and possible upgrades with our team.
+                    At IT Fixer, customers searching for a Gaming PC shop in Chennai can get guidance on troubleshooting, hardware conditions and suitable upgrade options based on their system&apos;s needs.
                   </p>
                 </div>
               </div>
@@ -369,13 +339,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <MapPin size={20} />
                     </div>
-                    <span className="card-tag">LOCAL ADVICE</span>
+
                   </div>
                   <h4 className="seo-h4">
-                    Find PC Builder Near me for Local Configuration Advice
+                    Find a PC Builder Near Me for In-Person Configuration Advice
                   </h4>
                   <p className="seo-p mb-0">
-                    Searching for a PC Builder Near me can be useful when you want to discuss a custom desktop, compare component options or receive in-person guidance. IT Fixer serves customers in Ashok Nagar, Jafferkhanpet and across Chennai.
+                    Searching for a pc build Near Me can help you discuss desktop specifications, compare components and get practical buying advice. IT Fixer assists customers from Ashok Nagar, Jafferkhanpet and other parts of Chennai with custom PC configurations.
                   </p>
                 </div>
               </div>
@@ -389,31 +359,15 @@ export default function WhyChooseITFixer() {
 
             {/* Card 13: H4 When PC Build Near Me Can Help with Upgrades */}
             <div className="elite-showcase-box p-4 p-md-5 rounded-4 mb-4 position-relative">
-              <div className="card-top-bar d-flex align-items-center justify-content-between mb-3">
-                <div className="card-icon-box highlight-icon">
-                  <Zap size={22} />
-                </div>
-                <span className="card-tag tag-brand">UPGRADE STRATEGY</span>
-              </div>
+
 
               <h4 className="seo-h4 text-brand fs-4 mb-3">
-                When PC Build Near me Can Help with Upgrades
+                When a PC Build Near Me Can Help with Upgrades
               </h4>
 
-              <p className="seo-p mb-3">
-                A PC Builder Near me can assess your current system and recommend suitable upgrades for your needs. Whether you want better gaming performance, smoother editing or more storage, checking compatibility helps you choose the right parts.
+              <p className="seo-p mb-0">
+                Searching for a pc build Near Me can help you explore upgrades for gaming, video editing or additional storage. The IT Fixer team evaluates your existing hardware before suggesting compatible components or a new configuration within your budget.
               </p>
-
-              <p className="seo-p mb-3">
-                Our team can also help you plan a new PC configuration that fits your budget and requirements.
-              </p>
-
-              <div className="pro-tip-box p-3 p-md-4 rounded-3 d-flex align-items-center gap-3">
-                <div className="tip-bullet"></div>
-                <p className="seo-p mb-0 text-white-50">
-                  Before contacting us, note your current PC specifications and the improvements you want to make. This helps us suggest suitable options.
-                </p>
-              </div>
             </div>
 
             {/* Section Chapter: 08 // Peripherals & Accessories */}
@@ -430,16 +384,16 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Headphones size={20} />
                     </div>
-                    <span className="card-tag">ACCESSORIES</span>
+
                   </div>
                   <h4 className="seo-h4">
-                    Complete Your Setup with Accessories from a PC accessories shop Chennai
+                    Complete Your Setup with Accessories from a Custom pc Build in Chennai
                   </h4>
                   <p className="seo-p mb-3">
-                    A computer setup may need a monitor, keyboard, mouse, headset or microphone, depending on how you use it. The right accessories can make gaming, streaming, studying and office work more convenient.
+                    A well-equipped computer setup may require monitors, keyboards, mice, headsets or microphones to suit your daily activities. Choosing the right accessories can improve comfort and convenience for gaming, streaming, studying and office work.
                   </p>
                   <p className="seo-p mb-0">
-                    A PC accessories store in Chennai customers visit should help them choose suitable accessories for their setup and intended use.
+                    Customers visiting IT Fixer for a Custom pc in Chennai can explore compatible accessories suited to their existing systems and everyday requirements.
                   </p>
                 </div>
               </div>
@@ -451,13 +405,13 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Keyboard size={20} />
                     </div>
-                    <span className="card-tag">PERIPHERALS CATALOG</span>
+
                   </div>
                   <h4 className="seo-h4">
-                    Choosing Peripherals at PC accessories store Chennai
+                    Choosing Peripherals at a Custom pc in Chennai
                   </h4>
                   <p className="seo-p mb-3">
-                    At a PC accessories shop Chennai, you can find:
+                    When visiting for a Custom pc in Chennai, you can explore peripherals and connectivity products for your setup, including:
                   </p>
                   <ul className="seo-spec-list mb-3">
                     <li>
@@ -466,7 +420,7 @@ export default function WhyChooseITFixer() {
                     </li>
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
-                      <span>Monitors for your preferred resolution and refresh rate</span>
+                      <span>Monitors with suitable resolution and refresh rates</span>
                     </li>
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
@@ -478,14 +432,11 @@ export default function WhyChooseITFixer() {
                     </li>
                     <li>
                       <span className="spec-check"><Check size={14} /></span>
-                      <span>Cables, adapters and other connectivity accessories</span>
+                      <span>Cables, adapters and connectivity accessories</span>
                     </li>
                   </ul>
-                  <p className="seo-p mb-3">
-                    A PC accessories shop in Chennai can help you check whether these peripherals are compatible with your current computer.
-                  </p>
                   <p className="seo-p mb-0">
-                    If you&apos;re building a gaming or streaming setup, a PC accessories shop Chennai can help you choose the accessories you need. When comparing a PC accessories store in Chennai, consider product compatibility and your intended use before making a purchase.
+                    Whether you&apos;re creating a gaming station or streaming workspace, a custom pc build in Chennai helps you consider device compatibility. When comparing a custom pc Chennai, evaluate connectivity, intended usage and compatibility before purchasing.
                   </p>
                 </div>
               </div>
@@ -505,16 +456,16 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box">
                       <Award size={20} />
                     </div>
-                    <span className="card-tag">VERIFIED QUALITY</span>
+
                   </div>
                   <h4 className="seo-h4">
-                    Why Choose a Gaming PC Builder In Chennai?
+                    Why Choose a Gaming PC Builder in Chennai?
                   </h4>
                   <p className="seo-p mb-3">
-                    IT Fixer, powered by Sigmah Enterprises, helps customers with custom PC builds, gaming laptops, editing systems and hardware upgrades. Our team provides clear, practical advice to help you choose the right setup.
+                    IT Fixer, powered by Sigmah Enterprises, provides PC solutions for gaming, professional workloads and creative projects. Our team focuses on component compatibility, practical configurations and technical guidance.
                   </p>
                   <p className="seo-p mb-0">
-                    When comparing a Gaming PC Store in Chennai, you can discuss your gaming, streaming or editing needs with our team. We can also help you explore upgrade options and choose suitable accessories.
+                    When choosing a Gaming PC Store in Chennai, consider its component knowledge and after-sales assistance. IT Fixer helps customers understand available configurations and make informed purchasing decisions.
                   </p>
                 </div>
               </div>
@@ -526,17 +477,17 @@ export default function WhyChooseITFixer() {
                     <div className="card-icon-box action-icon">
                       <Rocket size={20} />
                     </div>
-                    <span className="card-tag tag-brand">START YOUR BUILD</span>
+
                   </div>
                   <h4 className="seo-h4 text-brand">
-                    Plan Your Next PC Build with IT Fixer
+                    Plan Your Next Custom PC Build with IT Fixer
                   </h4>
                   <p className="seo-p mb-3">
-                    Looking for a gaming PC, streaming setup, editing system or hardware upgrade? IT Fixer can help you find the right option for your needs and budget.
+                    Whether you need a gaming PC, streaming setup, editing workstation or hardware upgrade, IT Fixer helps turn your requirements into a practical PC solution with options suited to your budget.
                   </p>
                   <div className="action-highlight-box p-3 rounded-3 border-brand">
                     <p className="seo-p mb-0 text-white fw-semibold">
-                      Speak with Gaming PC Builder in Chennai to discuss your requirements and plan a PC that suits your work, creativity and gaming needs.
+                      If you&apos;re searching for Gaming Pc in Chennai, connect with IT Fixer to discuss your PC requirements, explore suitable components and get guidance on building a system that matches your intended usage and budget.
                     </p>
                   </div>
                 </div>
@@ -906,6 +857,47 @@ export default function WhyChooseITFixer() {
         }
         .animate-fade-in {
           animation: fadeIn 0.45s ease-out forwards;
+        }
+
+        @media (max-width: 575px) {
+          .seo-master-hero {
+            padding: 22px 16px !important;
+          }
+          .seo-h1 {
+            font-size: 1.4rem;
+            line-height: 1.32;
+          }
+          .subtitle-lead {
+            font-size: 0.94rem;
+            line-height: 1.65;
+          }
+          .elite-card {
+            padding: 18px 16px;
+            border-radius: 14px;
+          }
+          .elite-showcase-box {
+            padding: 20px 16px !important;
+          }
+          .seo-h2 {
+            font-size: 1.15rem;
+          }
+          .seo-h3 {
+            font-size: 1.08rem;
+          }
+          .seo-h4 {
+            font-size: 1.04rem;
+          }
+          .seo-p {
+            font-size: 0.92rem;
+            line-height: 1.65;
+          }
+          .master-see-more-btn {
+            width: 100%;
+            max-width: 280px;
+            justify-content: center;
+            padding: 12px 24px;
+            font-size: 0.95rem;
+          }
         }
       `}</style>
     </section>
