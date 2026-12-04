@@ -22,16 +22,16 @@ export default function AboutSection() {
                         <div className="col-lg-6">
                             <div className="about-content">
                                 <div className="section-title mb-0">
-                                    <h5 className="subtitle text-uppercase tx-subTitle">Build Your Dream Gaming PC In Chennai</h5>
+                                    <h5 className="subtitle text-uppercase tx-subTitle">Build Your Dream Gaming &amp; Custom PC Build In Chennai</h5>
                                     <h2 className="tx-title sec_title">
-                                        High-Performance Gaming PCs, Streaming PCs & Editing PCs
+                                        High-Performance Gaming PCs, Streaming PCs &amp; Editing PCs
                                     </h2>
                                 </div>
                                 <p className="about-text">
-                                    IT Fixer is a leading Gaming PC Shop in Chennai, offering Custom Gaming PCs, Streaming PCs, Editing PCs, Gaming Laptops, Creator PCs and High-Performance Computer Systems. Whether you're a competitive gamer, YouTuber, live streamer, content creator, video editor or creative professional, we help you find the right system for smooth performance and reliable everyday use.
+                                    IT Fixer is a Gaming PC Shop in Chennai offering custom gaming desktops, streaming PCs, editing workstations, gaming laptops and creator systems. Whether you play competitive games, create YouTube videos, livestream content or work with professional editing software, our team helps you select a configuration that matches your workload and performance expectations.
                                 </p>
                                 <p className=" mt-2">
-                                    Our expert team helps you choose or customize a PC that matches your gaming, streaming, editing and content creation needs while making the most of your budget.
+                                    Our experienced team provides expert guidance on selecting and customizing PCs, helping you find the right configuration that balances performance, reliability and budget.
                                 </p>
 
 
