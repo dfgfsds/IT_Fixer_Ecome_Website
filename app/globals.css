@@ -1087,14 +1087,229 @@ input:autofill:active {
     transform: translateY(-2px);
 }
 
-/* Responsive typography for main titles */
+/* Responsive typography for main titles & Home Page Mobile Fixes */
+.hero_title span {
+  font-size: clamp(1.8rem, 5.2vw, 4.35rem);
+  line-height: 1.1;
+}
+
+@media (max-width: 1199px) {
+  .hero_title span {
+    font-size: clamp(1.8rem, 5.6vw, 3.5rem);
+  }
+}
+
 @media (max-width: 768px) {
   .sec_title, .tx-title {
-    font-size: clamp(24px, 6vw, 36px) !important;
-    line-height: 1.3 !important;
+    font-size: clamp(22px, 6vw, 34px) !important;
+    line-height: 1.28 !important;
   }
 
   .hero_title span {
-    font-size: 2.5rem !important;
+    font-size: clamp(1.65rem, 7.2vw, 2.5rem) !important;
+    line-height: 1.15 !important;
+  }
+
+  /* Hero section mobile layout */
+  .hero-2 {
+    padding: 105px 0 36px !important;
+    overflow: hidden !important;
+  }
+
+  .hero-2 .left-shape,
+  .hero-2 .right-shape,
+  .hero-2 .right-shape2,
+  .hero-2 .right-shape-3,
+  .hero-2 .blur-shape {
+    display: none !important;
+  }
+
+  .hero-2 .hero-content {
+    padding-bottom: 24px !important;
+    margin-left: 0 !important;
+  }
+
+  .hero-2 .hero-content .sub-title {
+    font-size: 12px !important;
+    letter-spacing: 1.5px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 10px !important;
+  }
+
+  .hero-2 .hero-content .hero-sub-content {
+    margin-top: 18px !important;
+    max-width: 100% !important;
+  }
+
+  .hero-2 .hero-content .hero-sub-content p {
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    margin-bottom: 22px !important;
+    max-width: 100% !important;
+  }
+
+  .hero-2 .hero-image {
+    max-width: 280px !important;
+    margin: 12px auto 0 !important;
+  }
+
+  /* Brand & About section mobile spacing */
+  .brand-section-2 {
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+
+  .about-section-21 {
+    padding-top: 20px !important;
+    padding-bottom: 45px !important;
+  }
+
+  .about-wrapper-2 .about-iamge {
+    padding: 8px !important;
+  }
+
+  /* Best products slider mobile touch visibility */
+  .game-section-2 .add-to-cart-overlay {
+    bottom: 0 !important;
+    padding: 9px 10px !important;
+    font-size: 12px !important;
+  }
+
+  .game-slider-pagination {
+    margin-top: 26px !important;
+    gap: 16px !important;
+  }
+
+  /* Trending section mobile cards */
+  .trending-match-section {
+    padding-top: 40px !important;
+    padding-bottom: 45px !important;
+  }
+
+  .trending-match-wrapper .trending-match-items {
+    padding: 18px 14px !important;
+    border-radius: 14px !important;
+    gap: 20px !important;
+    margin-bottom: 22px !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left {
+    width: 100% !important;
+    padding: 18px 14px !important;
+    border-radius: 10px !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-match-logo {
+    justify-content: center !important;
+    flex-wrap: nowrap !important;
+    gap: 10px !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-match-logo .gt-match-thumb {
+    max-width: 90px !important;
+    width: 90px !important;
+    height: auto !important;
+    flex-basis: auto !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-watch-now-items {
+    text-align: center !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-watch-now-items span {
+    font-size: 14px !important;
+    letter-spacing: 0.8px !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-watch-now-items .gt-watch-now-list {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+    margin-top: 14px !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-watch-now-items .gt-watch-now-list li {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-left .gt-watch-now-items .gt-watch-now-list li a {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 11px 8px !important;
+    font-size: 13px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-content {
+    text-align: center !important;
+  }
+
+  .trending-match-wrapper .trending-match-items .trending-match-content h3 {
+    font-size: 20px !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Testimonial & News mobile spacing */
+  .testimonial-box-items-2 {
+    padding: 20px 16px !important;
+  }
+
+  .testimonial-box-items-2 .testimonial-box-slider .client-info-items {
+    padding: 14px !important;
+    gap: 12px !important;
+  }
+
+  .testimonial-box-items-2 .testi-pagi {
+    margin-top: 20px !important;
+  }
+
+  .news-wrapper {
+    margin-top: 28px !important;
+  }
+
+  .news-box-items .content {
+    padding: 20px 16px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .about-wrapper-2 .about-iamge .text-shape {
+    max-width: 145px !important;
+    left: 14px !important;
+    bottom: 14px !important;
+  }
+
+  .about-wrapper-2 .about-content .counter-wrap-2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px 12px !important;
+    margin-top: 22px !important;
+    margin-bottom: 24px !important;
+  }
+
+  .about-wrapper-2 .about-content .counter-wrap-2 .counter-item-2 {
+    min-width: 0 !important;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+  }
+
+  .about-wrapper-2 .about-content .counter-wrap-2 .counter-item-2 h2 {
+    font-size: 28px !important;
+  }
+
+  .floating-whatsapp,
+  .floating-call {
+    right: 14px !important;
+    width: 44px !important;
+    height: 44px !important;
   }
 }

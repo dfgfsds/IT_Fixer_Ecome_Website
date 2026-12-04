@@ -272,6 +272,17 @@ export default function TestimonialSection() {
                     font-size: 0.95rem;
                     line-height: 1.6;
                 }
+                @media (max-width: 575px) {
+                    .faq-question-trigger {
+                        padding: 16px !important;
+                        font-size: 0.94rem;
+                        gap: 12px;
+                    }
+                    .faq-answer-panel > div {
+                        padding: 0 16px 16px !important;
+                        font-size: 0.88rem !important;
+                    }
+                }
             `}</style>
         </section>
     );
