@@ -313,10 +313,10 @@ export default function CustomPcBuild() {
                                                 </h2>
                                             </div>
                                             <p className="about-text wow fadeInUp mb-3" data-wow-delay=".4s" style={{ fontSize: '16px', lineHeight: '1.8' }}>
-                                                Looking for a reliable Custom PC Build in Chennai that matches your performance needs and budget? IT Fixer helps you build a custom desktop using genuine branded components with warranty support.
+                                                Looking for a Custom PC Build in Chennai? IT Fixer plans and assembles custom desktops with genuine branded components and manufacturer warranty support.
                                             </p>
                                             <p className="about-text wow fadeInUp mb-4" data-wow-delay=".5s" style={{ fontSize: '16px', lineHeight: '1.8' }}>
-                                                From a gaming PC and professional workstation to a budget home/office system, we offer fully customized PC solutions for your needs. Choose Intel or AMD processor-based systems with NVIDIA graphics for gaming, video editing, and everyday work. IT Fixer offers the best custom PC build in Chennai, focusing on high performance, reliability, and warranty support across Chennai and Tamil Nadu.
+                                                Whether you need a gaming PC, professional workstation, or budget home/office system, we help select compatible Intel or AMD processors and NVIDIA graphics solutions for your workload. IT Fixer provides professional assembly and support across Chennai and Tamil Nadu, with fully customized PC solutions focused on value and long-term usability.
                                             </p>
                                             <div className="d-flex gap-3 flex-wrap">
                                                 <Link href="/contact" className="vs-btn cart-animation-item">
@@ -341,22 +341,22 @@ export default function CustomPcBuild() {
                                     <Sparkles size={14} /> EXCELLENCE GUARANTEED
                                 </div>
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                    Why Choose IT Fixer for Custom PC Build in Chennai?
+                                    Why Choose IT Fixer for a Custom PC Build in Chennai?
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    At IT Fixer, we combine technical expertise with quality hardware to build custom PCs that suit your needs, budget, and performance expectations.
+                                    We recommend compatible components and assemble each PC around your requirements and budget.
                                 </p>
                             </div>
 
                             <div className="row justify-content-center g-4">
                                 {[
-                                    { num: "01", text: "Expert configuration guidance for your requirements", icon: <Cpu /> },
-                                    { num: "02", text: "Genuine branded components only", icon: <ShieldCheck /> },
-                                    { num: "03", text: "Budget-friendly and high-performance builds", icon: <Zap /> },
-                                    { num: "04", text: "Solutions for gaming, editing, streaming, and office use", icon: <MonitorPlay /> },
-                                    { num: "05", text: "Professional cable management and airflow optimization", icon: <Fan /> },
-                                    { num: "06", text: "Complete stress testing before delivery", icon: <BadgeCheck /> },
-                                    { num: "07", text: "Chennai-based support and after-sales service", icon: <MapPin /> },
+                                    { num: "01", text: "Configuration guidance based on your usage", icon: <Cpu /> },
+                                    { num: "02", text: "Genuine branded components with warranty", icon: <ShieldCheck /> },
+                                    { num: "03", text: "Builds for different budgets and performance needs", icon: <Zap /> },
+                                    { num: "04", text: "Systems for gaming, editing, streaming, and office work", icon: <MonitorPlay /> },
+                                    { num: "05", text: "Organized cable management and airflow", icon: <Fan /> },
+                                    { num: "06", text: "Stress testing before delivery", icon: <BadgeCheck /> },
+                                    { num: "07", text: "Chennai-based technical and after-sales support", icon: <MapPin /> },
                                 ].map((item, idx) => (
                                     <div className="col-xxl-4 col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card d-flex align-items-start gap-3">
@@ -386,18 +386,18 @@ export default function CustomPcBuild() {
                                     Who Needs a Custom PC Build in Chennai?
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    A custom PC build in Chennai is suitable for users who need a computer tailored to their specific work, gaming, or professional requirements.
+                                    A custom PC build in Chennai suits users who need a desktop configured for their software and workload.
                                 </p>
                             </div>
 
                             <div className="row g-4 mb-4">
                                 {[
-                                    { icon: <FaGamepad />, text: "Gamers seeking high FPS and smooth gameplay." },
+                                    { icon: <FaGamepad />, text: "Gamers seeking high FPS and responsive gameplay." },
                                     { icon: <FaVideo />, text: "Video editors using Premiere Pro, After Effects, or DaVinci Resolve." },
-                                    { icon: <FaPaintBrush />, text: "Graphic designers working with Photoshop, Illustrator, or Blender." },
-                                    { icon: <FaBroadcastTower />, text: "Streamers who need stable performance for live streaming." },
-                                    { icon: <FaCode />, text: "Software developers running multiple development environments." },
-                                    { icon: <FaBuilding />, text: "Businesses requiring powerful office workstations." },
+                                    { icon: <FaPaintBrush />, text: "Graphic designers working in Photoshop, Illustrator, or Blender." },
+                                    { icon: <FaBroadcastTower />, text: "Streamers running live broadcasts." },
+                                    { icon: <FaCode />, text: "Software developers using multiple development environments." },
+                                    { icon: <FaBuilding />, text: "Businesses needing office workstations." },
                                 ].map((item, idx) => (
                                     <div className="col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card d-flex align-items-center gap-3">
@@ -414,7 +414,7 @@ export default function CustomPcBuild() {
 
                             <div className="p-4 rounded-3 text-center" style={{ background: 'rgba(203, 254, 28, 0.05)', border: '1px solid rgba(203, 254, 28, 0.25)' }}>
                                 <p className="mb-0 text-white" style={{ fontSize: '16px', fontWeight: 500 }}>
-                                    IT Fixer helps each user choose and build a perfectly optimized PC for their workflow, based on their needs and budget.
+                                    IT Fixer recommends a PC configuration suited to their workflow, budget, and performance needs.
                                 </p>
                             </div>
                         </div>
@@ -428,10 +428,10 @@ export default function CustomPcBuild() {
                                     <Flame size={14} /> PURPOSE BUILT
                                 </div>
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                    Custom PC Builds Based on Your Needs
+                                    Budget Custom PC Builds in Chennai Based on Your Needs
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    IT Fixer offers custom PC configurations for different workloads, helping you choose the right system for your needs and budget.
+                                    IT Fixer offers configurations for different workloads and budgets.
                                 </p>
                             </div>
 
@@ -439,27 +439,27 @@ export default function CustomPcBuild() {
                                 {[
                                     {
                                         title: "Gaming PC Build",
-                                        desc: "Enjoy smooth gameplay with powerful GPUs, fast RAM, and optimized cooling.",
+                                        desc: "Choose graphics, RAM, and cooling suited to your games. ",
                                         icon: <MonitorPlay size={24} />
                                     },
                                     {
                                         title: "Video Editing PC",
-                                        desc: "Edit videos efficiently with powerful CPUs, high RAM capacity, and SSD storage for faster rendering.",
+                                        desc: "Edit and render video with suitable processors, RAM, and SSD storage.",
                                         icon: <Video size={24} />
                                     },
                                     {
                                         title: "Streaming PC",
-                                        desc: "Stream and game smoothly with multi-core processors and stable system performance.",
+                                        desc: "Stream and game with multi-core processors suited to simultaneous workloads. ",
                                         icon: <Tv size={24} />
                                     },
                                     {
                                         title: "Office PC",
-                                        desc: "Choose budget-friendly systems for daily productivity and business tasks.",
+                                        desc: "Run everyday productivity and business applications on budget-friendly systems.",
                                         icon: <Briefcase size={24} />
                                     },
                                     {
                                         title: "3D Rendering PC",
-                                        desc: "Handle demanding modeling and rendering workloads with high-end GPUs and processors.",
+                                        desc: "Handle 3D models and rendering with capable GPUs and processors.",
                                         icon: <Box size={24} />
                                     },
                                 ].map((item, idx) => (
@@ -492,7 +492,7 @@ export default function CustomPcBuild() {
                                     Customize Every Component
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    Choose the components that suit your performance needs, budget, and preferred to Build your PC.
+                                    Select components to match your usage and budget.
                                 </p>
                             </div>
 
@@ -500,14 +500,14 @@ export default function CustomPcBuild() {
                                 <div className="col-lg-7">
                                     <div className="row g-3">
                                         {[
-                                            { title: "Processor", desc: "Select the latest Intel or AMD CPUs for your workload.", icon: <Cpu /> },
-                                            { title: "Motherboard", desc: "Choose gaming or professional chipsets to match your build.", icon: <Settings /> },
-                                            { title: "RAM", desc: "Configure DDR4 or DDR5 high-speed memory for smooth multitasking.", icon: <Zap /> },
-                                            { title: "Storage", desc: "Pick NVMe SSD, SATA SSD, or HDD options based on your storage needs.", icon: <HardDrive /> },
-                                            { title: "Graphics Card", desc: "Choose NVIDIA or AMD GPUs for gaming and creative applications.", icon: <MonitorPlay /> },
-                                            { title: "Power Supply", desc: "Select a high-efficiency SMPS suited to your components.", icon: <Plug /> },
-                                            { title: "Cabinet", desc: "Explore premium designs with proper airflow.", icon: <Server /> },
-                                            { title: "Cooling", desc: "Choose air cooling or liquid cooling to manage system temperatures.", icon: <Fan /> },
+                                            { title: "Processor", desc: "Choose Intel or AMD CPUs for your applications.", icon: <Cpu /> },
+                                            { title: "Motherboard", desc: "Choose a chipset compatible with your selected hardware.", icon: <Settings /> },
+                                            { title: "RAM", desc: "Select DDR4 or DDR5 memory for your multitasking needs.", icon: <Zap /> },
+                                            { title: "Storage", desc: "Choose NVMe SSD, SATA SSD, or HDD storage based on speed and capacity.", icon: <HardDrive /> },
+                                            { title: "Graphics Card", desc: "Choose NVIDIA or AMD GPUs for gaming and creative work.", icon: <MonitorPlay /> },
+                                            { title: "Power Supply", desc: "Select an SMPS with sufficient capacity for your components.", icon: <Plug /> },
+                                            { title: "Cabinet", desc: "Choose a cabinet that fits your hardware and airflow needs.", icon: <Server /> },
+                                            { title: "Cooling", desc: "Choose air or liquid cooling for your processor and workload.", icon: <Fan /> },
                                         ].map((item, idx) => (
                                             <div className="col-md-6" key={idx}>
                                                 <div className="cpc-card p-3">
@@ -557,19 +557,19 @@ export default function CustomPcBuild() {
                                             <Zap size={14} /> PEAK PERFORMANCE
                                         </div>
                                         <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                            Performance Benefits of Custom PC Build
+                                            Performance Benefits of Custom PC Build in Chennai
                                         </h2>
                                         <p className="about-text wow fadeInUp mt-2" data-wow-delay=".3s" style={{ fontSize: '15px' }}>
-                                            Choosing a custom PC build in Chennai helps you get a system tailored to your performance needs, with benefits such as:
+                                            A custom PC build in Chennai lets you choose hardware for everyday, gaming, and professional workloads.
                                         </p>
                                     </div>
 
                                     <div className="d-flex flex-column gap-3 mb-4">
                                         {[
-                                            "Faster boot times with SSD and NVMe drives.",
+                                            "Faster boot times with SSDs and NVMe drives.",
                                             "Higher FPS in games with dedicated GPUs.",
-                                            "Smoother multitasking with high RAM capacity.",
-                                            "Better thermal performance through optimized airflow.",
+                                            "Smoother multitasking with sufficient RAM.",
+                                            "Better thermal performance through airflow.",
                                             "Long-term reliability with branded components.",
                                         ].map((benefit, idx) => (
                                             <div key={idx} className="d-flex align-items-center gap-3 p-3 rounded-2" style={{ background: 'rgba(18, 22, 31, 0.6)', border: '1px solid rgba(255, 255, 255, 0.1)' }}>
@@ -583,7 +583,7 @@ export default function CustomPcBuild() {
 
                                     <div className="p-3 rounded-2" style={{ background: 'rgba(203, 254, 28, 0.05)', borderLeft: '4px solid #cbfe1c' }}>
                                         <p className="mb-0 text-white" style={{ fontSize: '14px', lineHeight: '1.7' }}>
-                                            Every custom-built system is configured for real-world performance, not just specifications, helping you get the most from your investment.
+                                            Each system is matched to your workload and compatible components for real-world performance, not just specifications.
                                         </p>
                                     </div>
                                 </div>
@@ -602,28 +602,28 @@ export default function CustomPcBuild() {
                                     Top Brands We Use in Custom PC Builds
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    At IT Fixer, we offer components from trusted global brands to suit different performance needs and budgets.
+                                    IT Fixer offers established hardware brands for different configurations and budgets.
                                 </p>
                             </div>
 
                             <div className="row g-4 mb-4">
                                 {[
-                                    { title: "Processors: Intel and AMD", tag: "CPU" },
-                                    { title: "Motherboards: ASUS, MSI, and Gigabyte", tag: "Motherboard" },
-                                    { title: "RAM: Corsair and G.Skill", tag: "Memory" },
-                                    { title: "SSDs: Samsung, WD, and Crucial", tag: "Storage" },
-                                    { title: "Graphics Cards: NVIDIA GeForce and AMD Radeon", tag: "Graphics" },
-                                    { title: "Cabinets and Cooling: Cooler Master and NZXT", tag: "Cooling & Case" },
+                                    { title: "Processors: Intel and AMD for different computing workloads.", tag: "CPU" },
+                                    { title: "Motherboards: ASUS, MSI, and Gigabyte for compatible system configurations.", tag: "Motherboard" },
+                                    { title: "RAM: Corsair and G.Skill for memory requirements.", tag: "Memory" },
+                                    { title: "SSDs: Samsung, WD, and Crucial for storage solutions.", tag: "Storage" },
+                                    { title: "Graphics Cards: NVIDIA GeForce and AMD Radeon for gaming and professional applications.", tag: "Graphics" },
+                                    { title: "Cabinets and Cooling: Cooler Master and NZXT for PC enclosures and cooling solutions.", tag: "Cooling & Case" },
                                 ].map((item, idx) => (
                                     <div className="col-lg-6" key={idx}>
-                                        <div className="cpc-card d-flex align-items-center justify-content-between p-3">
+                                        <div className="cpc-card d-flex align-items-center justify-content-between gap-3 p-3">
                                             <div className="d-flex align-items-center gap-3">
-                                                <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#cbfe1c' }} />
-                                                <h6 className="text-white mb-0" style={{ fontSize: '16px', fontWeight: 600 }}>
+                                                <div className="flex-shrink-0" style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#cbfe1c' }} />
+                                                <h6 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600, lineHeight: '1.5' }}>
                                                     {item.title}
                                                 </h6>
                                             </div>
-                                            <span style={{ fontSize: '12px', background: 'rgba(255,255,255,0.06)', padding: '4px 10px', borderRadius: '4px', color: '#cbfe1c', fontWeight: 600 }}>
+                                            <span className="flex-shrink-0" style={{ fontSize: '12px', background: 'rgba(255,255,255,0.06)', padding: '4px 10px', borderRadius: '4px', color: '#cbfe1c', fontWeight: 600 }}>
                                                 {item.tag}
                                             </span>
                                         </div>
@@ -632,7 +632,7 @@ export default function CustomPcBuild() {
                             </div>
 
                             <p className="text-center text-secondary mb-0" style={{ fontSize: '15px' }}>
-                                These component options help us build PCs focused on high performance, durability, and warranty support.
+                                These component options support high performance, durability, and warranty support.
                             </p>
                         </div>
                     </section>
@@ -648,25 +648,25 @@ export default function CustomPcBuild() {
                                     Why IT Fixer is the Best Custom PC Builder in Chennai
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    IT Fixer makes custom PC building easier with personalized guidance and support tailored to your requirements.
+                                    Choosing IT Fixer for your custom PC build means getting practical guidance, clear pricing, and support throughout the process.
                                 </p>
                             </div>
 
                             <div className="row g-4 mb-4">
                                 {[
-                                    { title: "Chennai-based expert team", icon: <MapPin /> },
-                                    { title: "Fast delivery across Tamil Nadu", icon: <Globe /> },
-                                    { title: "Transparent pricing with no hidden costs", icon: <Banknote /> },
-                                    { title: "Personalized consultation for your needs", icon: <Users /> },
-                                    { title: "On-site and remote support", icon: <HeadphonesIcon /> },
-                                    { title: "Trusted by gamers and professionals", icon: <ShieldCheck /> },
+                                    { title: "Chennai-based expert team with knowledge of custom PC configurations.", icon: <MapPin /> },
+                                    { title: "Fast delivery across Tamil Nadu for convenient service.", icon: <Globe /> },
+                                    { title: "Transparent pricing with no hidden costs before confirming your build.", icon: <Banknote /> },
+                                    { title: "Personalized consultation to help you select suitable components.", icon: <Users /> },
+                                    { title: "On-site and remote support for technical assistance.", icon: <HeadphonesIcon /> },
+                                    { title: "Trusted by gamers and professionals for different computing requirements.", icon: <ShieldCheck /> },
                                 ].map((item, idx) => (
                                     <div className="col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card text-center p-4">
                                             <div className="cpc-icon-box mx-auto">
                                                 {item.icon}
                                             </div>
-                                            <h4 className="text-white mb-0" style={{ fontSize: '16px', fontWeight: 600 }}>
+                                            <h4 className="text-white mb-0" style={{ fontSize: '16px', fontWeight: 600, lineHeight: '1.5' }}>
                                                 {item.title}
                                             </h4>
                                         </div>
@@ -676,7 +676,7 @@ export default function CustomPcBuild() {
 
                             <div className="p-3 rounded-3 text-center" style={{ background: 'rgba(203, 254, 28, 0.05)', border: '1px solid rgba(203, 254, 28, 0.2)' }}>
                                 <p className="text-white mb-0" style={{ fontSize: '15px' }}>
-                                    We aim to be among the top-rated custom PC builders in Chennai by focusing on quality, performance, and customer satisfaction.
+                                    IT Fixer aims to serve customers as one of the custom gaming PC builders in Chennai, with careful workmanship and customer support.
                                 </p>
                             </div>
                         </div>
@@ -692,32 +692,32 @@ export default function CustomPcBuild() {
                                             <MonitorPlay size={14} /> GAMING RIGS
                                         </div>
                                         <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                            Gaming PC Build in Chennai
+                                            Gaming PC Builder in Chennai
                                         </h2>
                                         <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px', lineHeight: '1.8' }}>
-                                            Looking for a powerful Custom Gaming PC in Chennai? IT Fixer builds gaming systems tailored to your budget, preferred games, and performance goals.
+                                            Need a Custom Gaming PC in Chennai? IT Fixer recommends a configuration based on your games, budget, and visual performance needs.
                                         </p>
                                     </div>
 
                                     <h4 className="text-white mb-3" style={{ fontSize: '16px', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                                        Our gaming PC builds support:
+                                        Our gaming PC builds are designed for:
                                     </h4>
                                     <div className="d-flex flex-wrap gap-2 mb-4">
                                         {[
-                                            "High FPS gaming",
-                                            "Streaming setups",
-                                            "1080p, 1440p, and 4K gaming",
-                                            "eSports performance",
-                                            "RGB gaming builds",
+                                            "High FPS gaming for responsive gameplay",
+                                            "Streaming setups for gaming and live broadcasts",
+                                            "1080p, 1440p, and 4K gaming based on your display requirements",
+                                            "eSports performance for competitive gaming",
+                                            "RGB gaming builds for a personalized setup",
                                         ].map((tag, idx) => (
                                             <span key={idx} className="cpc-chip">
-                                                <CheckCircle2 size={16} color="#cbfe1c" /> {tag}
+                                                <CheckCircle2 size={16} color="#cbfe1c" className="flex-shrink-0" /> {tag}
                                             </span>
                                         ))}
                                     </div>
 
                                     <p className="about-text mb-0" style={{ fontSize: '15px', lineHeight: '1.7' }}>
-                                        From budget gaming PCs to high-end rigs, we help you choose a setup that delivers the performance you need.
+                                        IT Fixer offers gaming PCs from budget builds to high-end configurations.
                                     </p>
                                 </div>
                                 <div className="col-lg-6">
@@ -746,29 +746,29 @@ export default function CustomPcBuild() {
                                             <Cpu size={14} /> PRO WORKSTATIONS
                                         </div>
                                         <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                            Workstation PC Build in Chennai
+                                            Workstation & Gaming PC Builder in Chennai
                                         </h2>
                                         <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px', lineHeight: '1.8' }}>
-                                            Looking for a reliable Workstation PC Build in Chennai for professional tasks? IT Fixer configures workstations to support demanding workloads, including:
+                                            Need a Workstation PC Build in Chennai? IT Fixer configures workstations for demanding professional tasks, including:
                                         </p>
                                     </div>
 
                                     <div className="d-flex flex-wrap gap-2 mb-4">
                                         {[
-                                            "Video editing",
-                                            "3D rendering",
-                                            "Architecture and design",
-                                            "Software development",
-                                            "Business productivity",
+                                            "Video editing for professional content production",
+                                            "3D rendering for detailed models and visual projects",
+                                            "Architecture and design for design and visualization applications",
+                                            "Software development for coding and development environments",
+                                            "Business productivity for professional and workplace applications",
                                         ].map((tag, idx) => (
                                             <span key={idx} className="cpc-chip">
-                                                <CheckCircle2 size={16} color="#cbfe1c" /> {tag}
+                                                <CheckCircle2 size={16} color="#cbfe1c" className="flex-shrink-0" /> {tag}
                                             </span>
                                         ))}
                                     </div>
 
                                     <p className="about-text mb-0" style={{ fontSize: '15px', lineHeight: '1.7' }}>
-                                        Our workstation PCs combine powerful processors, high RAM capacity, and advanced GPUs to support smooth multitasking and efficient rendering.
+                                        Our workstation PCs use suitable processors, RAM, and GPUs for complex projects, multitasking, and rendering.
                                     </p>
                                 </div>
                                 <div className="col-lg-6 order-lg-1">
@@ -798,25 +798,25 @@ export default function CustomPcBuild() {
                                     Why Choose a Custom PC Instead of a Branded Desktop?
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    A custom PC gives you more control over your computer’s performance, components, and future upgrades.
+                                    A custom PC lets you choose hardware, software, and upgrade options for your needs.
                                 </p>
                             </div>
 
                             <div className="row g-4 mb-4">
                                 {[
-                                    "Better performance for your budget",
-                                    "Fully upgradeable and future-ready",
-                                    "No unwanted pre-installed software",
-                                    "Component-level warranty",
-                                    "Optimized cooling and airflow",
-                                    "Full control over configuration",
+                                    "Better performance for your budget with component choices that match your needs.",
+                                    "Fully upgradeable and future-ready to accommodate changing requirements.",
+                                    "No unwanted pre-installed software, giving you control over your system setup.",
+                                    "Component-level warranty based on individual manufacturer coverage.",
+                                    "Optimized cooling and airflow according to your hardware configuration.",
+                                    "Full control over configuration, from component selection to system setup.",
                                 ].map((item, idx) => (
                                     <div className="col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card d-flex align-items-center gap-3">
-                                            <div className="cpc-step-num">
+                                            <div className="cpc-step-num flex-shrink-0">
                                                 <Check color="#cbfe1c" size={20} />
                                             </div>
-                                            <h4 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600 }}>
+                                            <h4 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600, lineHeight: '1.5' }}>
                                                 {item}
                                             </h4>
                                         </div>
@@ -826,7 +826,7 @@ export default function CustomPcBuild() {
 
                             <div className="p-4 rounded-3 text-center" style={{ background: 'rgba(203, 254, 28, 0.05)', border: '1px solid rgba(203, 254, 28, 0.2)' }}>
                                 <p className="text-white mb-0" style={{ fontSize: '15px' }}>
-                                    A custom desktop computer in Chennai offers flexibility to choose the right components, meet your needs, and get long-term value from your investment.
+                                    A custom desktop computer in Chennai offers flexible configurations and individual component upgrades.
                                 </p>
                             </div>
                         </div>
@@ -842,24 +842,30 @@ export default function CustomPcBuild() {
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
                                     Our Custom PC Build Process
                                 </h2>
+                                <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
+                                    We follow a structured approach to make your custom PC build straightforward, from initial planning to final handover.
+                                </p>
                             </div>
 
                             <div className="mx-auto" style={{ maxWidth: '750px' }}>
                                 {[
-                                    { num: "01", text: "Discuss your requirements and plan your budget." },
-                                    { num: "02", text: "Select suitable components and receive a transparent quotation." },
-                                    { num: "03", text: "Get professional assembly with proper cable management." },
-                                    { num: "04", text: "Complete performance checks and stress testing." },
-                                    { num: "05", text: "Choose convenient delivery or store pickup." },
+                                    { num: "01", title: "Requirement Discussion & Budget Planning", desc: "Confirm your usage and budget." },
+                                    { num: "02", title: "Component Selection & Quotation", desc: "Recommend compatible components and share an itemized quotation." },
+                                    { num: "03", title: "Professional Assembly & Cable Management", desc: "Assemble the hardware and organize cable routing." },
+                                    { num: "04", title: "Performance Checks & Stress Testing", desc: "Check system stability before delivery." },
+                                    { num: "05", title: "Delivery or Store Pickup", desc: "Choose delivery or store pickup." },
                                 ].map((step, idx) => (
                                     <div className="cpc-step-item" key={idx}>
-                                        <div className="cpc-step-num">
+                                        <div className="cpc-step-num flex-shrink-0">
                                             {step.num}
                                         </div>
-                                        <div className="d-flex align-items-center" style={{ minHeight: '44px' }}>
-                                            <h4 className="text-white mb-0" style={{ fontSize: '16px', fontWeight: 600 }}>
-                                                {step.num} – {step.text}
+                                        <div>
+                                            <h4 className="text-white mb-1" style={{ fontSize: '16px', fontWeight: 600 }}>
+                                                {step.num} – {step.title}
                                             </h4>
+                                            <p className="mb-0 text-secondary" style={{ fontSize: '14px', lineHeight: '1.6' }}>
+                                                {step.desc}
+                                            </p>
                                         </div>
                                     </div>
                                 ))}
@@ -875,13 +881,13 @@ export default function CustomPcBuild() {
                                     <Star size={14} /> #1 CHOICE IN CHENNAI
                                 </div>
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim mb-4">
-                                    Best Place for Custom PC Build in Chennai
+                                    Best Place for Custom PC Builder in Chennai
                                 </h2>
                                 <p className="about-text mb-3" style={{ fontSize: '16px', lineHeight: '1.8' }}>
-                                    IT Fixer provides reliable Custom PC Build in Chennai services, helping you choose a system that fits your needs, preferences, and budget.
+                                    Need a Custom PC Build in Chennai? IT Fixer helps select a desktop configuration for your usage and budget.
                                 </p>
                                 <p className="about-text mb-4" style={{ fontSize: '16px', lineHeight: '1.8' }}>
-                                    Whether you're a gamer, content creator, streamer, or business user, we help you find the right PC setup for your everyday tasks and performance goals.
+                                    Whether you're a gamer, content creator, streamer, or business user, we recommend PC options for gaming, creative work, streaming, and office use.
                                 </p>
                                 <Link href="/contact" className="vs-btn cart-animation-item">
                                     GET IN TOUCH WITH IT FIXER
@@ -900,6 +906,9 @@ export default function CustomPcBuild() {
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
                                     Custom PC vs Branded Desktop – Which Is Better?
                                 </h2>
+                                <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
+                                    Compare custom pc and branded desktops by budget, hardware choice, and upgrade needs:
+                                </p>
                             </div>
 
                             <div className="cpc-table-wrap mb-4">
@@ -936,7 +945,7 @@ export default function CustomPcBuild() {
 
                             <div className="p-4 rounded-3 text-center" style={{ background: 'rgba(203, 254, 28, 0.05)', border: '1px solid rgba(203, 254, 28, 0.2)' }}>
                                 <p className="text-white mb-0" style={{ fontSize: '15px' }}>
-                                    A custom PC build in Chennai lets you choose your components, balance performance with your budget, and enjoy greater flexibility for future upgrades.
+                                    A custom PC build in Chennai lets you select components, manage costs, and plan upgrades.
                                 </p>
                             </div>
                         </div>
@@ -950,10 +959,10 @@ export default function CustomPcBuild() {
                                     <Banknote size={14} /> TRANSPARENT RATES
                                 </div>
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                    Custom PC Build in Chennai Price
+                                    PC Build shop in Chennai for Custom PC Build
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    The custom PC build Chennai price depends on your chosen components, configuration, and performance requirements.
+                                    The custom PC build Chennai price depends on hardware and intended use. Starting ranges include:
                                 </p>
                             </div>
 
@@ -963,7 +972,7 @@ export default function CustomPcBuild() {
                                     { title: "Budget Gaming PC", price: "Starting from ₹40,000" },
                                     { title: "Mid-Range Gaming PC", price: "₹60,000–₹90,000" },
                                     { title: "High-End Gaming PC", price: "₹1,00,000+" },
-                                    { title: "Workstation PC", price: "Priced based on requirements" },
+                                    { title: "Workstation PC", price: "Quoted based on specific requirements" },
                                 ].map((item, idx) => (
                                     <div className="col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card text-center p-4">
@@ -979,7 +988,7 @@ export default function CustomPcBuild() {
                             </div>
 
                             <p className="text-center text-secondary mb-0" style={{ fontSize: '15px' }}>
-                                IT Fixer offers transparent pricing with no hidden charges, helping you choose a PC that fits your needs and budget.
+                                IT Fixer provides transparent pricing with no hidden charges for budget planning.
                             </p>
                         </div>
                     </section>
@@ -995,22 +1004,22 @@ export default function CustomPcBuild() {
                                     Trusted Custom PC Builder in Chennai
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    IT Fixer builds reliable, performance-optimized custom PCs with attention to quality and long-term usability.
+                                    IT Fixer assembles and checks systems for everyday use and future upgrades.
                                 </p>
                             </div>
 
                             <div className="row g-4 justify-content-center">
                                 {[
-                                    "Genuine components with warranty",
-                                    "Proper BIOS configuration",
+                                    "Genuine components with warranty coverage",
+                                    "Proper BIOS configuration for selected hardware",
                                     "Stability testing before delivery",
                                     "Secure packaging and delivery",
-                                    "Long-term upgrade support",
+                                    "Long-term upgrade support for changing requirements",
                                 ].map((point, idx) => (
                                     <div className="col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card d-flex align-items-center gap-3">
                                             <CheckCircle2 color="#cbfe1c" size={24} className="flex-shrink-0" />
-                                            <h4 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600 }}>
+                                            <h4 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600, lineHeight: '1.5' }}>
                                                 {point}
                                             </h4>
                                         </div>
@@ -1030,15 +1039,15 @@ export default function CustomPcBuild() {
                                             <Sparkles size={14} /> START BUILDING
                                         </div>
                                         <h2 className="tx-title sec_title tz-itm-title tz-itm-anim mb-3">
-                                            Get Your Custom PC Build in Chennai Today
+                                            PC Build Near me for Gaming PC Build Chennai
                                         </h2>
                                         <p className="about-text mb-4" style={{ fontSize: '16px', lineHeight: '1.7' }}>
-                                            Ready to build your dream PC? IT Fixer helps you choose the right setup for your needs and budget.
+                                            Planning a PC? Get guidance on components, pricing, and configurations in IT Fixer.
                                         </p>
 
                                         <div className="row g-3 mb-4">
                                             {[
-                                                "Free consultation",
+                                                "Free consultation to discuss your requirements",
                                                 "Performance-based recommendations",
                                                 "Transparent pricing",
                                                 "Genuine branded components",
@@ -1058,7 +1067,7 @@ export default function CustomPcBuild() {
                                         </div>
 
                                         <p className="text-white fw-bold mb-4" style={{ fontSize: '15px' }}>
-                                            Contact IT Fixer to get started with your Custom PC Build in Chennai.
+                                            Contact IT Fixer to discuss your requirements for a Custom PC Build in Chennai.
                                         </p>
 
                                         <div className="d-flex gap-3 flex-wrap">
@@ -1092,27 +1101,27 @@ export default function CustomPcBuild() {
                                     <HeadphonesIcon size={14} /> DEDICATED CARE
                                 </div>
                                 <h2 className="tx-title sec_title tz-itm-title tz-itm-anim">
-                                    After-Sales Support & Warranty
+                                    After-Sales Support & Warranty in Custom PC Build in Chennai
                                 </h2>
                                 <p className="about-text wow fadeInUp mt-3" data-wow-delay=".3s" style={{ fontSize: '16px' }}>
-                                    At IT Fixer, our support continues beyond delivery to help you keep your PC running reliably.
+                                    IT Fixer also assists with maintenance, technical issues, and future upgrades.
                                 </p>
                             </div>
 
                             <div className="row g-4 justify-content-center mb-4">
                                 {[
-                                    { title: "Component-level warranty", icon: <BadgeCheck /> },
-                                    { title: "Technical support assistance", icon: <HeadphonesIcon /> },
-                                    { title: "Upgrade guidance", icon: <ArrowUpCircle /> },
-                                    { title: "Troubleshooting support", icon: <Wrench /> },
-                                    { title: "Maintenance recommendations", icon: <CalendarCheck /> },
+                                    { title: "Component-level warranty according to manufacturer terms.", icon: <BadgeCheck /> },
+                                    { title: "Technical support assistance for PC-related queries.", icon: <HeadphonesIcon /> },
+                                    { title: "Upgrade guidance when your computing requirements change.", icon: <ArrowUpCircle /> },
+                                    { title: "Troubleshooting support to help identify and resolve system issues.", icon: <Wrench /> },
+                                    { title: "Maintenance recommendations for ongoing system care.", icon: <CalendarCheck /> },
                                 ].map((item, idx) => (
                                     <div className="col-lg-4 col-md-6" key={idx}>
                                         <div className="cpc-card d-flex align-items-center gap-3">
-                                            <div className="cpc-icon-box mb-0">
+                                            <div className="cpc-icon-box mb-0 flex-shrink-0">
                                                 {item.icon}
                                             </div>
-                                            <h4 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600 }}>
+                                            <h4 className="text-white mb-0" style={{ fontSize: '15px', fontWeight: 600, lineHeight: '1.5' }}>
                                                 {item.title}
                                             </h4>
                                         </div>
@@ -1121,7 +1130,7 @@ export default function CustomPcBuild() {
                             </div>
 
                             <p className="text-center text-secondary mb-0" style={{ fontSize: '15px' }}>
-                                We help you maintain your system for smooth, reliable performance for years.
+                                Our support helps maintain smooth, reliable performance.
                             </p>
                         </div>
                     </section>
@@ -1210,28 +1219,28 @@ export default function CustomPcBuild() {
                             <div className="mx-auto" style={{ maxWidth: '850px' }}>
                                 {[
                                     {
-                                        q: "Why choose IT Fixer for custom PC build in Chennai?",
-                                        a: "IT Fixer offers expert guidance, genuine components, professional assembly, and local support."
+                                        q: "1. Where can I get a custom PC built in Chennai?",
+                                        a: "You can get a custom PC built at IT Fixer in Chennai. We help customers choose compatible components and configurations for gaming, video editing, streaming, office work, and professional applications."
                                     },
                                     {
-                                        q: "Can I choose my own components?",
-                                        a: "Yes, you can customize every component to suit your needs and budget."
+                                        q: "2. How much does it cost to build a custom PC in Chennai?",
+                                        a: "Custom PC build prices at IT Fixer start from ₹25,000 for budget office PCs and ₹40,000 for budget gaming PCs. Mid-range gaming PCs range from ₹60,000 to ₹90,000, while high-end and workstation builds depend on the selected components."
                                     },
                                     {
-                                        q: "How long does it take to build a PC?",
-                                        a: "Most builds are completed within 1–3 days, depending on component availability and configuration."
+                                        q: "3. Can I build a gaming PC according to my budget?",
+                                        a: "Yes. IT Fixer offers gaming PC configurations for different budgets, from entry-level gaming systems to high-end PCs. Component selection depends on your preferred games, resolution, and performance expectations."
                                     },
                                     {
-                                        q: "Are custom PCs upgradeable?",
-                                        a: "Yes, upgrades are possible depending on component compatibility."
+                                        q: "4. Which is better for gaming: Intel or AMD?",
+                                        a: "Both Intel and AMD offer processors suitable for gaming. The right choice depends on your budget, graphics card, preferred games, and overall PC configuration."
                                     },
                                     {
-                                        q: "Do you provide warranty?",
-                                        a: "Yes, components are covered by their respective manufacturer warranties."
+                                        q: "5. Can I customize every component of my desktop PC?",
+                                        a: "Yes. You can choose the processor, motherboard, RAM, storage, graphics card, power supply, cabinet, and cooling according to your requirements and hardware compatibility."
                                     },
                                     {
-                                        q: "Can you build budget gaming PCs?",
-                                        a: "Yes, we offer budget gaming PCs configured for your performance needs."
+                                        q: "6. What components are needed to build a gaming PC?",
+                                        a: "A gaming PC generally requires a processor, motherboard, RAM, SSD storage, dedicated graphics card, power supply, cabinet, and cooling solution. The component selection depends on the games and resolution you plan to use."
                                     },
                                 ].map((faq, idx) => {
                                     const isOpen = openFaq === idx;
