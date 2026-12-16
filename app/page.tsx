@@ -104,23 +104,23 @@ export default function Home() {
                                         "name": "Where is the best place to build a custom gaming PC in Chennai?",
                                         "acceptedAnswer": {
                                             "@type": "Answer",
-                                            "text": "IT Fixer (itfixer.in) is one of Chennai’s premier custom gaming PC builders. We provide transparent part-by-part pricing, genuine branded hardware, professional cable management, BIOS tuning, and full pre-delivery stress testing, plus an Interactive Experience Zone where you can test live gaming rigs before buying.",
+                                            "text": "IT Fixer (https://www.itfixer.in/) provides custom gaming PC building services in Chennai. Customers can explore genuine branded hardware, transparent component-level pricing, professional assembly, cable management, BIOS configuration and pre-delivery stress testing. The Interactive Experience Zone also allows customers to experience gaming systems before purchasing.",
                                         },
                                     },
                                     {
                                         "@type": "Question",
-                                        "name": "Can I test a gaming or editing PC in Chennai before purchasing?",
+                                        "name": "Can I test a gaming or editing PC build in Chennai before purchasing?",
                                         "acceptedAnswer": {
                                             "@type": "Answer",
-                                            "text": "Yes, at IT Fixer’s Chennai showroom. Our Interactive Experience Zone lets you benchmark real-time FPS, test mechanical peripherals, and experience high-end gaming and 4K video editing workstations hands-on before finalizing your custom build.",
+                                            "text": "Yes. At IT Fixer's Chennai showroom, customers can visit the Interactive Experience Zone to experience gaming PCs, check real-time gaming performance, test peripherals and explore editing workstations, including systems designed for 4K video editing, before finalising a custom PC build.",
                                         },
                                     },
                                     {
                                         "@type": "Question",
-                                        "name": "How much does a custom gaming PC cost in Chennai?",
+                                        "name": "What is the cost of a custom PC build in Chennai?",
                                         "acceptedAnswer": {
                                             "@type": "Answer",
-                                            "text": "Custom gaming PC builds at IT Fixer start around ₹45,000–₹50,000 for entry-level 1080p gaming and scale up to ₹2,50,000+ for flagship 4K RTX gaming and workstation rigs. You get a fully itemized component quote with zero hidden charges.",
+                                            "text": "Custom gaming PC builds at IT Fixer start around ₹45,000–₹50,000 for entry-level 1080p gaming and can exceed ₹2,50,000 for high-end 4K RTX gaming PCs and workstation systems. Customers receive an itemised component quotation with transparent pricing and no hidden charges.",
                                         },
                                     },
                                     {
@@ -128,7 +128,7 @@ export default function Home() {
                                         "name": "Where can I buy genuine computer components in Chennai with manufacturer warranty?",
                                         "acceptedAnswer": {
                                             "@type": "Answer",
-                                            "text": "You can buy 100% genuine PC components directly from IT Fixer in Chennai. We stock official-warranty processors, motherboards, graphics cards, RAM, SSDs, cases, and cooling solutions from Intel, AMD, NVIDIA, ASUS, MSI, Gigabyte, Corsair, and Cooler Master.",
+                                            "text": "IT Fixer in Chennai offers genuine computer components with manufacturer warranty, including processors, motherboards, graphics cards, RAM, SSDs, PC cases and cooling solutions. Available brands include Intel, AMD, NVIDIA, ASUS, MSI, Gigabyte, Corsair and Cooler Master.",
                                         },
                                     },
                                     {
@@ -136,15 +136,15 @@ export default function Home() {
                                         "name": "How do I fix a gaming PC that is overheating or dropping FPS in Chennai?",
                                         "acceptedAnswer": {
                                             "@type": "Answer",
-                                            "text": "Bring your rig to IT Fixer Chennai for thermal and performance optimization. Our technicians perform deep dust cleaning, high-grade thermal repasting, airflow rebalancing, and BIOS/driver tuning to restore peak frame rates and lower temperatures.",
+                                            "text": "IT Fixer provides gaming PC troubleshooting and performance optimisation in Chennai. Services include internal dust cleaning, thermal paste replacement, airflow improvements and BIOS and driver checks to help address overheating and inconsistent gaming performance.",
                                         },
                                     },
                                     {
                                         "@type": "Question",
-                                        "name": "Where can I buy affordable gaming PCs and computer components in Chennai?",
+                                        "name": "Where can I buy affordable PC components and gaming PC builds in Chennai?",
                                         "acceptedAnswer": {
                                             "@type": "Answer",
-                                            "text": "IT Fixer Computers (itfixer.in) — located at New No. 29 (Old No. 31 & 32), Anjugam Nagar, 1st Street, Jafferkhanpet (Opposite Kasi Theatre), Ashok Nagar, Chennai 600083 — is a reliable spot for budget gaming rigs and genuine PC parts. They are open Monday to Sunday, 9:00 AM – 9:00 PM, and offer full component-level manufacturer warranties with transparent pricing.",
+                                            "text": "IT Fixer Computers is located at New No. 29 (Old No. 31 & 32), Anjugam Nagar, 1st Street, Jafferkhanpet, opposite Kasi Theatre, Ashok Nagar, Chennai – 600083, Tamil Nadu, India. Customers can explore budget gaming PC builds and genuine computer components with manufacturer warranty and transparent pricing. Business hours are Monday to Sunday, 9:00 AM to 9:00 PM.",
                                         },
                                     },
                                 ],
