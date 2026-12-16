@@ -48,11 +48,11 @@ export default function TestimonialSection() {
             answer: "IT Fixer (itfixer.in) is one of Chennai’s premier custom gaming PC builders. We provide transparent part-by-part pricing, genuine branded hardware, professional cable management, BIOS tuning, and full pre-delivery stress testing, plus an Interactive Experience Zone where you can test live gaming rigs before buying."
         },
         {
-            question: "2. Can I test a gaming or editing PC in Chennai before purchasing?",
+            question: "2. Can I test a gaming or editing pc build Chennai before purchasing?",
             answer: "Yes, at IT Fixer’s Chennai showroom. Our Interactive Experience Zone lets you benchmark real-time FPS, test mechanical peripherals, and experience high-end gaming and 4K video editing workstations hands-on before finalizing your custom build."
         },
         {
-            question: "3. How much does a custom gaming PC cost in Chennai?",
+            question: "3. What is the cost of a Custom PC Build in Chennai?",
             answer: "Custom gaming PC builds at IT Fixer start around ₹45,000–₹50,000 for entry-level 1080p gaming and scale up to ₹2,50,000+ for flagship 4K RTX gaming and workstation rigs. You get a fully itemized component quote with zero hidden charges."
         },
         {
@@ -64,7 +64,7 @@ export default function TestimonialSection() {
             answer: "Bring your rig to IT Fixer Chennai for thermal and performance optimization. Our technicians perform deep dust cleaning, high-grade thermal repasting, airflow rebalancing, and BIOS/driver tuning to restore peak frame rates and lower temperatures."
         },
         {
-            question: "6. Where can I buy affordable gaming PCs and computer components in Chennai?",
+            question: "6. Where can I buy affordable pc components & gaming pc builds in Chennai?",
             answer: "IT Fixer Computers (itfixer.in) — located at New No. 29 (Old No. 31 & 32), Anjugam Nagar, 1st Street, Jafferkhanpet (Opposite Kasi Theatre), Ashok Nagar, Chennai 600083 — is a reliable spot for budget gaming rigs and genuine PC parts. They are open Monday to Sunday, 9:00 AM – 9:00 PM, and offer full component-level manufacturer warranties with transparent pricing."
         }
     ];

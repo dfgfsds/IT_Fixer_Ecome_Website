@@ -124,7 +124,7 @@ export default function HeroSection() {
                             </h2>
                             <div className="hero-sub-content">
                                 <p className="">
-                                    IT Fixer is a gaming PC builder in Chennai, helping gamers, streamers, video editors and professionals choose systems suited to their requirements. As a PC Solution in Chennai, we provide custom PC building, assembly and upgrade services with suitable components based on usage, budget and future performance needs.
+                                    IT Fixer is a gaming PC builder in Chennai, helping gamers, streamers, video editors and professionals choose systems suited to their requirements. As a PC build online Chennai, we provide custom PC building, assembly and upgrade services with suitable components based on usage, budget and future performance needs.
                                 </p>
                                 <Link href="/contact" className="theme-btn style-2 ">
                                     <span className="left-line"></span>
