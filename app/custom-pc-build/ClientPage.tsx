@@ -765,6 +765,13 @@ export default function CustomPcBuild() {
                                                 <CheckCircle2 size={16} color="#cbfe1c" className="flex-shrink-0" /> {tag}
                                             </span>
                                         ))}
+
+
+
+
+
+
+
                                     </div>
 
                                     <p className="about-text mb-0" style={{ fontSize: '15px', lineHeight: '1.7' }}>
