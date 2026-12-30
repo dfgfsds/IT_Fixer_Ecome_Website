@@ -18,22 +18,31 @@ import WhyChooseITFixer from "@/components/WhyChooseITFixer";
 
 export async function generateMetadata(): Promise<Metadata> {
     return {
-        title: "Best Streaming, Editing & Gaming PCs Builder in Chennai",
+        title: "Custom PC Build in Chennai for gaming & Editing - IT Fixer",
 
         description:
-            "Looking for a gaming PC builder in Chennai? Explore custom gaming PCs, streaming setups and editing systems tailored to your budget and performance needs.",
+            "Get custom PC builds in Chennai for gaming, streaming and editing. Explore high-performance PCs, workstations and upgrades at IT Fixer.",
 
         keywords: [
+            "custom PC build in Chennai",
             "gaming PC builder in Chennai",
-            "custom gaming PC",
-            "gaming PC shop",
-            "streaming PC",
-            "video editing workstation",
-            "gaming laptops",
-            "PC components",
-            "PC accessories",
-            "custom PC builds",
-            "gaming computer store Chennai",
+            "gaming PC shop in Chennai",
+            "gaming PC store in Chennai",
+            "PC builder Chennai",
+            "PC assembly Chennai",
+            "gaming desktops Chennai",
+            "streaming PC Chennai",
+            "editing PC Chennai",
+            "editing workstation Chennai",
+            "gaming laptops Chennai",
+            "computer shop Chennai",
+            "PC components Chennai",
+            "PC upgrades Chennai",
+            "PC accessories Chennai",
+            "custom gaming computers",
+            "high performance PCs",
+            "creator PCs",
+            "professional workstations",
         ],
 
         robots: {
@@ -51,14 +60,14 @@ export async function generateMetadata(): Promise<Metadata> {
         openGraph: {
             type: "website",
             siteName: "IT Fixer",
-            title: "Best Streaming, Editing & Gaming PCs Builder in Chennai",
+            title: "Custom PC Build in Chennai for gaming & Editing - IT Fixer",
             description:
-                "Looking for a gaming PC builder in Chennai? Explore custom gaming PCs, streaming setups and editing systems tailored to your budget and performance needs.",
+                "Get custom PC builds in Chennai for gaming, streaming and editing. Explore high-performance PCs, workstations and upgrades at IT Fixer.",
             url: "https://www.itfixer.in/",
             locale: "en_IN",
             images: [
                 {
-                    url: "https://www.itfixer.in/assets/img/logo.png",
+                    url: "https://www.itfixer.in/assets/img/pc-build.webp",
                     alt: "Custom gaming PCs, streaming setups and editing workstations at IT Fixer in Chennai",
                 },
             ],
@@ -66,12 +75,12 @@ export async function generateMetadata(): Promise<Metadata> {
 
         twitter: {
             card: "summary_large_image",
-            title: "Best Streaming, Editing & Gaming PCs Builder in Chennai",
+            title: "Custom PC Build in Chennai for gaming & Editing - IT Fixer",
             description:
-                "Looking for a gaming PC builder in Chennai? Explore custom gaming PCs, streaming setups and editing systems tailored to your budget and performance needs.",
+                "Get custom PC builds in Chennai for gaming, streaming and editing. Explore high-performance PCs, workstations and upgrades at IT Fixer.",
             images: [
                 {
-                    url: "https://www.itfixer.in/assets/img/logo.png",
+                    url: "https://www.itfixer.in/assets/img/pc-build.webp",
                     alt: "Gaming PCs and editing workstations from IT Fixer",
                 },
             ],
@@ -79,14 +88,18 @@ export async function generateMetadata(): Promise<Metadata> {
 
         other: {
             image_src:
-                "https://www.itfixer.in/assets/img/logo.png",
+                "https://www.itfixer.in/assets/img/pc-build.webp",
         },
     };
 }
 
 export default function Home() {
     return (
-        <div>
+        <div style={{ overflowX: "hidden" }}>
+            <link
+                rel="image_src"
+                href="https://www.itfixer.in/assets/img/pc-build.webp"
+            />
             <script
                 id="schema-graph"
                 type="application/ld+json"
@@ -156,11 +169,40 @@ export default function Home() {
                                 "url": "https://www.itfixer.in/",
                                 "name": "IT Fixer",
                                 "description":
-                                    "Gaming PCs, custom PC builds, streaming systems, editing workstations, gaming laptops and computer components in Chennai.",
+                                    "IT Fixer provides custom gaming PCs, streaming PCs, editing workstations, gaming laptops and PC building services in Chennai.",
                                 "inLanguage": "en-IN",
                                 "publisher": {
                                     "@id": "https://www.itfixer.in/#localbusiness",
                                 },
+                            },
+                            {
+                                "@context": "https://schema.org",
+                                "@type": "Organization",
+                                "@id": "https://www.itfixer.in/#organization",
+                                "name": "IT Fixer",
+                                "legalName": "Sigmah Enterprises",
+                                "url": "https://www.itfixer.in/",
+                                "logo": "https://www.itfixer.in/assets/img/logo.png",
+                                "image": "https://www.itfixer.in/assets/img/logo.png",
+                                "description":
+                                    "IT Fixer provides custom gaming PCs, editing workstations, streaming setups, gaming laptops and computer solutions.",
+                                "email": "info@itfixer.in",
+                                "telephone": "+91 8585858768",
+                                "address": {
+                                    "@type": "PostalAddress",
+                                    "streetAddress":
+                                        "New No 29, Old No 31 & 32, Anjugam Nagar, 1st Street, Jafferkhanpet, Opposite Kasi Theatre, Ashok Nagar",
+                                    "addressLocality": "Chennai",
+                                    "addressRegion": "Tamil Nadu",
+                                    "postalCode": "600083",
+                                    "addressCountry": "IN",
+                                },
+                                "sameAs": [
+                                    "https://www.facebook.com/itfixer7",
+                                    "https://www.instagram.com/it__fixer",
+                                    "https://www.youtube.com/@Itfixer_fix-it-fast",
+                                    "https://www.linkedin.com/company/it-fixer-gaming",
+                                ],
                             },
                             {
                                 "@context": "https://schema.org",
@@ -217,11 +259,11 @@ export default function Home() {
                                 "@type": "WebPage",
                                 "@id": "https://www.itfixer.in/#webpage",
                                 "url": "https://www.itfixer.in/",
-                                "name": "Best Streaming, Editing & Gaming PCs Builder in Chennai",
+                                "name": "Custom PC Build in Chennai for gaming & Editing - IT Fixer",
                                 "headline":
-                                    "Best Gaming, Streaming & Editing PC Shop in Chennai",
+                                    "Custom PC Build in Chennai for gaming & Editing - IT Fixer",
                                 "description":
-                                    "Looking for a gaming PC builder in Chennai? Explore custom gaming PCs, streaming setups and editing systems tailored to your budget and performance needs.",
+                                    "IT Fixer, powered by Sigmah Enterprises, offers custom gaming PCs, gaming laptops, streaming PCs, editing workstations, PC components, accessories and computer upgrade services in Chennai.",
                                 "inLanguage": "en-IN",
                                 "isPartOf": {
                                     "@id": "https://www.itfixer.in/#website",

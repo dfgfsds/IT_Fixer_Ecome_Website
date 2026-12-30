@@ -110,11 +110,11 @@ export default function BestGameSection() {
                                 prevEl: ".game-slider-pagination .array-prev",
                             },
                             breakpoints: {
-                                1199: { slidesPerView: 3.9 },
-                                991: { slidesPerView: 2.4 },
-                                767: { slidesPerView: 2 },
-                                575: { slidesPerView: 1.4 },
-                                0: { slidesPerView: 1.3 },
+                                1199: { slidesPerView: 3.9, spaceBetween: 30 },
+                                991: { slidesPerView: 2.4, spaceBetween: 24 },
+                                767: { slidesPerView: 2, spaceBetween: 20 },
+                                575: { slidesPerView: 1.4, spaceBetween: 16 },
+                                0: { slidesPerView: 1.25, spaceBetween: 14 },
                             },
                         });
                     }

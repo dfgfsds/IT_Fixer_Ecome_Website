@@ -120,7 +120,7 @@ export default function NewsSection() {
 
     return (
         <>
-            <section className="news-section-2 section-padding pt-0">
+            <section className="news-section-2 section-padding pt-0 fix overflow-hidden">
                 <div className="game-controll-shape">
                     <img src="assets/img/home-2/news/game-controll-shape.png" alt="" />
                 </div>

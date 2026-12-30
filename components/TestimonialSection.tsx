@@ -70,7 +70,7 @@ export default function TestimonialSection() {
     ];
 
     return (
-        <section className="testimonial-section-2 section-padding pt-2 pb-5" style={{ backgroundColor: "#080808" }}>
+        <section className="testimonial-section-2 section-padding pt-2 pb-5 fix overflow-hidden" style={{ backgroundColor: "#080808" }}>
             <div className="container">
                 {/* Testimonial Row */}
                 <div className="row g-4 align-items-center mb-5">
