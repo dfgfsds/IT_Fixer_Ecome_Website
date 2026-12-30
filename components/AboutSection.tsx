@@ -7,7 +7,7 @@ export default function AboutSection() {
             </div>
             <div className="container">
                 <div className="about-wrapper-2">
-                    <div className="row g-lg-4 align-items-center">
+                    <div className="row g-4 align-items-center">
                         <div className="col-lg-6">
                             <div className="about-iamge">
                                 <img src="assets/img/home-2/about/aout-01.jpg" alt="img" />
@@ -22,16 +22,16 @@ export default function AboutSection() {
                         <div className="col-lg-6">
                             <div className="about-content">
                                 <div className="section-title mb-0">
-                                    <h5 className="subtitle text-uppercase tx-subTitle">Build Your Dream Gaming &amp; Custom PC Build In Chennai</h5>
+                                    <h5 className="subtitle text-uppercase tx-subTitle">Build Your Dream Gaming PC In Chennai</h5>
                                     <h2 className="tx-title sec_title">
                                         High-Performance Gaming PCs, Streaming PCs &amp; Editing PCs
                                     </h2>
                                 </div>
                                 <p className="about-text">
-                                    IT Fixer is a Gaming PC Shop in Chennai offering custom gaming desktops, streaming PCs, editing workstations, gaming laptops and creator systems. Whether you play competitive games, create YouTube videos, livestream content or work with professional editing software, our team helps you select a configuration that matches your workload and performance expectations.
+                                    IT Fixer is a gaming PC shop in Chennai, specialising in custom PC builds for gaming, streaming and video editing. We offer gaming desktops, creator PCs, gaming laptops and high-performance computer systems, including All-in-One PCs, to support different personal and professional computing requirements.
                                 </p>
                                 <p className=" mt-2">
-                                    Our experienced team provides expert guidance on selecting and customizing PCs, helping you find the right configuration that balances performance, reliability and budget.
+                                    From competitive gaming and live streaming to video production and creative applications, our team helps customers identify suitable hardware configurations based on their software requirements, performance expectations and budget. We assist with processor &amp; graphics card selection, memory, storage and other component to help customers with 12-months brand warranty.
                                 </p>
 
 

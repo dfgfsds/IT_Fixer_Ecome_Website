@@ -113,18 +113,18 @@ export default function HeroSection() {
                             </h2>
                             <h2 className="hero_title" style={{ lineHeight: "1.1" }}>
                                 <span style={{ display: "block", color: "#cbfe1c", marginBottom: "0.15rem" }}>
-                                    High Performance
+                                    High-Performance
                                 </span>
                                 <span style={{ display: "block", marginBottom: "0.15rem" }}>
                                     Gaming PCs, Streaming
                                 </span>
                                 <span style={{ display: "block" }}>
-                                    Setups &amp; Editing Pcs
+                                    Setups &amp; Editing PCs
                                 </span>
                             </h2>
                             <div className="hero-sub-content">
                                 <p className="">
-                                    IT Fixer is a gaming PC builder in Chennai, helping gamers, streamers, video editors and professionals choose systems suited to their requirements. As a PC build online Chennai, we provide custom PC building, assembly and upgrade services with suitable components based on usage, budget and future performance needs.
+                                    IT Fixer is an experienced gaming PC builder in Chennai, helping gamers, streamers, video editors and content creators find dependable computer solutions. As a trusted PC Solution in Chennai, we provide custom PC assembly and upgrade services tailored to your work requirements, performance expectations and budget.
                                 </p>
                                 <Link href="/contact" className="theme-btn style-2 ">
                                     <span className="left-line"></span>

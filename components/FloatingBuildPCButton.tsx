@@ -16,7 +16,7 @@ export default function FloatingBuildPCButton() {
       alignItems: 'center'
     }}>
       <Link href="/build-your-pc" style={{ textDecoration: 'none' }}>
-        <div className="d-flex align-items-center justify-content-center shadow-lg" style={{
+        <div className="d-flex align-items-center justify-content-center shadow-lg floating-build-pc-btn" style={{
           backgroundColor: '#CBFE1C',
           color: '#000',
           padding: '20px 10px',

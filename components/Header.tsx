@@ -302,7 +302,7 @@ export default function Header() {
                                         </Link>
                                     </div>
 
-                                    <div className="header-button header-venom-btn-wrapper pe-3 d-flex align-items-center">
+                                    <div className="header-button header-venom-btn-wrapper pe-3 d-none d-xl-flex align-items-center">
                                         <a
                                             href="https://www.itfixer199.com/"
                                             className="header-venom-btn"
